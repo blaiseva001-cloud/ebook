@@ -833,7 +833,7 @@ function BooksView({ onAddToCart, onToggleWishlist }) {
         {/* Load More */}
         <div className="text-center mt-12">
           <button className="btn-secondary px-8 py-3">
-            Load More Books
+            Load More Book
           </button>
         </div>
       </div>
